@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this exact-rational certificate or dual verifiers, please cite this work."
+type: software
+title: "Exact-Rational Lower Bound C_104 > 1921/6250 = 0.30736 on the Balance Constant of Finite Posets (1/3-2/3 Conjecture)"
+authors:
+  - family-names: "Coleman"
+    given-names: "Theo"
+date-released: "2026-12-26"
+license: MIT
+repository-code: "https://github.com/c1theo/c104a-poset-balance-certificate"
+keywords:
+  - "1/3-2/3 conjecture"
+  - "finite posets"
+  - "linear extensions"
+  - "balance constant"
+  - "exact rational certificate"
+  - "computer-assisted proof"
